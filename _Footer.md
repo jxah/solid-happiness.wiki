@@ -1,1 +1,1 @@
-### this was made by Jxah/Escambron/Maparce
+### This was made by Jxah/Escambron/Maparce
